@@ -1,1 +1,7 @@
-# programiranje-korisnickih-interfejsa
+# Programiranje Korisnickih Interfejsa
+
+Tehnologije:
+- Angular
+-Bootstrap
+-FontAwesome
+-Axios HTTP
